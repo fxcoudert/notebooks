@@ -3,7 +3,7 @@ channels:
   - conda-forge
 dependencies:
   # Enforce Python version
-  - python=3.12
+  - python=3.13
 
   # Scientific python
   - jupyterlab
@@ -42,8 +42,8 @@ dependencies:
   - ruff
 
   # For study of biosystems
-  - deepmd-kit
-  - lammps
+  # - deepmd-kit
+  # - lammps
 
   # Install some things through pip
   - pip
